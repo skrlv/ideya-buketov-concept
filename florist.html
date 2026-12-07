@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#261320">
+  <title>Журнал флориста — Идея букетов · Демо</title>
+  <link rel="stylesheet" href="./assets/fonts/faces.css">
+  <link rel="stylesheet" href="./florist.css">
+  <script src="./relay.js" defer></script>
+  <script src="./live.js" defer></script>
+  <script src="./florist.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К заявкам</a>
+  <header class="mast"><div class="wrap mast-row">
+    <a class="studio" href="./" aria-label="Идея букетов, витрина">
+      <svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="18" cy="18" rx="15" ry="6.5"/><ellipse cx="18" cy="18" rx="15" ry="6.5" transform="rotate(60 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="6.5" transform="rotate(120 18 18)"/></g></svg>
+      <span>Идея букетов</span></a>
+    <a class="back" href="./">К витрине <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div></header>
+  <main class="wrap" id="content" tabindex="-1">
+    <div class="page-title"><div><h1>Журнал флориста</h1><p>Демонстрационные заявки на доставку по Вологде.</p></div>
+      <div class="channel-actions" id="channel-actions" hidden><button id="copy-shop" type="button" class="primary">Скопировать ссылку для покупателей</button><button id="copy-room" type="button" class="subtle">Скопировать ссылку на этот журнал</button><p>Откройте журнал на телефоне флориста. Покупателям передайте ссылку на витрину.</p></div>
+    </div>
+    <p id="live-status" aria-live="polite"></p>
+    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    <div class="failure" id="failure" role="alert" hidden><h2>Не получилось открыть ссылку</h2><p>Попросите отправить полную ссылку на заявку ещё раз или оформите пример на витрине.</p><a href="./" class="action">Открыть витрину</a></div>
+    <div class="empty-panel" id="empty" hidden>
+      <div class="empty-photo" aria-hidden="true"></div>
+      <div class="empty-copy"><h2>Пока нет заявок</h2><p>Выберите букет и дату на витрине. Здесь появится карточка с составом заказа и временем доставки.</p><a href="./" class="action">Подобрать букет</a></div>
+    </div>
+    <div class="workbench" id="workbench" hidden>
+      <section class="inbox" aria-labelledby="inbox-heading"><h2 id="inbox-heading">Заявки</h2><div id="order-list"></div></section>
+      <section class="ticket" id="ticket" aria-label="Карточка заявки"></section>
+    </div>
+    <noscript><p class="failure">Включите JavaScript, чтобы открыть заявки.</p></noscript>
+  </main>
+  <footer class="wrap"><span>Идея букетов · Вологда</span><span>Демо-журнал</span></footer>
+</body>
+</html>

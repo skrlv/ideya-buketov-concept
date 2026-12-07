@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#220d1c">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="Демо цветочной мастерской «Идея букетов» в Вологде. Подберите букет под бюджет и дату доставки.">
+  <meta property="og:title" content="Идея букетов · Скажи цветами">
+  <meta property="og:description" content="Выберите букет к своей дате. Интерактивное демо для вологодской цветочной мастерской.">
+  <meta property="og:image" content="https://skrlv.github.io/ideya-buketov-concept/assets/hero.webp">
+  <title>Идея букетов · Цветы с доставкой в Вологде · Демо</title>
+  <link rel="icon" href="./assets/flower.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts/faces.css">
+  <link rel="stylesheet" href="./studio.css">
+  <link rel="stylesheet" href="./order.css">
+  <script defer src="./relay.js"></script>
+  <script defer src="./live.js"></script>
+  <script defer src="./order.js"></script>
+  <script defer src="./studio.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="flower" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="18" cy="18" rx="15" ry="6.5"/><ellipse cx="18" cy="18" rx="15" ry="6.5" transform="rotate(60 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="6.5" transform="rotate(120 18 18)"/></g></symbol>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a class="skip" href="#order">Перейти к подбору</a>
+  <header class="masthead">
+      <div class="frame head-row">
+        <a class="wordmark" href="#top" aria-label="Идея букетов, к началу"><svg aria-hidden="true"><use href="#flower"/></svg><span>Идея букетов</span></a>
+        <nav aria-label="По странице"><a href="#order">Подбор букета</a><a href="#atlas">Атлас цветов</a><a href="#studio">Мастерская</a></nav>
+        <a class="desk-link" href="./florist.html" data-desk>Флористу <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+      </div>
+    </header>
+  <main>
+  <section class="cover" id="top" aria-labelledby="cover-title">
+    <picture class="cover-photo">
+      <source media="(max-width: 700px)" srcset="./assets/hero-mobile.webp">
+      <img src="./assets/hero.webp" width="1536" height="1024" fetchpriority="high" alt="Садовые розы и винные георгины на тёмном фоне">
+    </picture>
+
+    <div class="cover-body frame">
+      <div class="cover-copy">
+        <h1 id="cover-title">Скажи<br><span>цветами<span class="period">.</span></span></h1>
+        <p>Букет в Вологде к вашей дате. Выберите оттенки и сумму, в которую хотите уложиться.</p>
+        <a class="hero-action" href="#order">Подобрать букет <svg class="icon" aria-hidden="true"><use href="#arr"/></svg></a>
+      </div>
+      <div class="cover-foot"><span>Демонстрационная витрина</span><a href="#atlas">Рассмотреть цветы <svg class="icon" aria-hidden="true"><use href="#arr"/></svg></a></div>
+    </div>
+    <svg class="paper-fold" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path class="paper-back" d="M0 88 1200 34V100H0Z"/><path class="paper-front" d="M0 72 1200 98V100H0Z"/></svg>
+  </section>
+  <div id="purchase">
+    <section id="order" aria-label="Подбор букета"><div id="order-app"></div><noscript><div class="frame">Для выбора бюджета и даты включите JavaScript в браузере.</div></noscript></section>
+    <section id="atlas" class="atlas" aria-labelledby="atlas-title">
+      <div class="frame">
+        <div class="atlas-head"><h2 id="atlas-title">Атлас цветов<span>.</span></h2><p>Три палитры крупным планом.</p></div>
+        <div class="atlas-grid">
+          <div class="atlas-choices">
+            <button data-plate="rosa" aria-pressed="true" aria-controls="atlas-photo"><i class="sample rosa"></i><span>Румянец</span><svg class="icon" aria-hidden="true"><use href="#arr"/></svg></button>
+            <button data-plate="vinyl" aria-pressed="false" aria-controls="atlas-photo"><i class="sample vinyl"></i><span>Винил</span><svg class="icon" aria-hidden="true"><use href="#arr"/></svg></button>
+            <button data-plate="luna" aria-pressed="false" aria-controls="atlas-photo"><i class="sample luna"></i><span>Луна</span><svg class="icon" aria-hidden="true"><use href="#arr"/></svg></button>
+          </div>
+          <figure class="atlas-figure">
+            <div class="atlas-photo" id="atlas-photo">
+              <img id="base-photo" src="./assets/rosa.webp" alt="Садовые розы и ранункулюсы пудрового оттенка" width="640" height="960" loading="lazy">
+              <div class="atlas-print" aria-hidden="true"></div>
+            </div>
+            <figcaption><div aria-live="polite"><strong id="atlas-caption">Розы и ранункулюсы</strong><span id="atlas-price">2 900 ₽ в демо</span></div><button type="button" id="choose-atlas">Выбрать этот букет <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></button></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </div>
+  </main>
+  <footer id="studio">
+    <div class="frame">
+      <div class="footer-grid"><div><div class="footer-title"><svg aria-hidden="true"><use href="#flower"/></svg><h2>Идея букетов</h2></div><p>Цветочная мастерская в Вологде</p></div><address>Вологда, мкр. Зелёный город, 4<br><a href="https://2gis.ru/vologda/firm/70000001103712434" rel="noopener" target="_blank">Открыть в 2ГИС <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a></address></div>
+      <div class="credits"><p>Независимое демо. Фотографии, букеты, цены и интервалы доставки приведены для примера.</p><a href="./florist.html" data-desk>Журнал флориста <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
